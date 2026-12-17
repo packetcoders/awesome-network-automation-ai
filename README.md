@@ -35,32 +35,60 @@ Maintained by [Packet Coders](https://www.packetcoders.io).
 
 *LLM-based assistants, copilots, and agentic systems for networking and engineering tasks.*
 
+- [A2A Protocol](https://github.com/a2aproject/A2A) - Open Agent2Agent protocol, now under the Linux Foundation, for one agent to discover another through its agent card and hand it tasks over HTTP.
 - [Agent Skills](https://github.com/addyosmani/agent-skills) - Pack of production engineering skills for coding agents covering spec-driven development, incremental implementation, code simplification, and review gates, portable across Claude Code, Cursor, Codex, and others.
+- [Agent Skills Specification](https://agentskills.io/) - Open format for packaging instructions, scripts, and reference files into folders that coding agents such as Claude Code and Codex load on demand.
+- [AGENTS.md](https://agents.md/) - Open format for a single Markdown file of project instructions that coding agents such as Codex read before working in a repository.
 - [caveman](https://github.com/JuliusBrussee/caveman) - Agent skill that cuts output tokens by rewriting agent prose into a terse fragment style, with configurable compression levels and commands for commits and memory-file rewrites.
+- [Claude Code](https://github.com/anthropics/claude-code) - Anthropic's agentic coding tool for the terminal and IDE that reads a codebase, edits files, and runs commands, extended through MCP servers, skills, and subagents.
+- [Codex CLI](https://github.com/openai/codex) - OpenAI's open-source coding agent for the terminal that reads, edits, and runs code locally, configured through AGENTS.md, skills, and MCP servers.
 - [GAIT](https://github.com/automateyournetwork/gait) - Version control system for AI conversations that commits, branches, and merges agent turns, and pins selected turns into a persistent memory layer injected into every later prompt.
 - [herdr](https://herdr.dev/) - Terminal-native multiplexer for AI coding agents that gives each agent its own pane, with automatic state detection, detachable persistent sessions, and a socket API for orchestration.
+- [Langflow](https://github.com/langflow-ai/langflow) - Visual builder for agents and LLM workflows in which models, prompts, and MCP tools are dragged onto a canvas, wired together, and served as an API.
 - [MCPyATS](https://github.com/automateyournetwork/MCPyATS) - Containerised reference stack pairing Cisco pyATS with a LangGraph agent, a Streamlit frontend, and a set of MCP tool servers, plus an A2A adapter for agent-to-agent delegation.
 - [NetBox ReAct Agent](https://github.com/automateyournetwork/netbox_react_agent) - ReAct agent that performs CRUD operations against the NetBox API from plain-English prompts, with separate branches for OpenAI models and local models via Ollama.
 - [NetClaw](https://github.com/automateyournetwork/netclaw) - Agentic network engineering assistant built on OpenClaw, bundling hundreds of skills and MCP integrations across multi-vendor devices, controllers, labs, observability, and ITSM, with change gating, source-of-truth reconciliation, and an immutable audit trail.
 - [NetCopilot](https://github.com/AnasProgrammer2/netcopilot) - SSH/Telnet/serial client with ARIA, an agent that runs diagnostic commands and explains root causes across Cisco, Juniper, Arista, Nokia SR-OS, Huawei VRP, MikroTik, Fortinet, Palo Alto, and F5 (source-available, BSL 1.1).
+- [Ollama](https://github.com/ollama/ollama) - Runs open-weight models locally behind an OpenAI-compatible API, so existing SDK code can target local hardware by changing the base URL.
+- [Open Responses](https://www.openresponses.org/) - Open specification, based on the OpenAI Responses API, for one LLM request and streaming schema that works across providers.
 - [Open WebUI](https://github.com/open-webui/open-webui) - Self-hosted, extensible AI platform and chat interface that runs fully offline, supporting multiple LLM runners (Ollama, OpenAI-compatible APIs), RAG, and tool calling.
 - [Ponytail](https://github.com/DietrichGebert/ponytail) - Plugin for AI coding agents (Claude Code, Codex, Copilot) that enforces a "reuse before you build" decision ladder to minimise new code.
 - [Skills for Real Engineers](https://github.com/mattpocock/skills) - Collection of composable agent skills targeting common coding-agent failure modes, including TDD, code review, bug diagnosis, and codebase architecture improvement.
+- [tinyspec](https://github.com/nmcdaines/tinyspec) - Small Rust CLI for spec-driven development with Claude Code, keeping Markdown specs in the repo that the agent refines into a plan and then implements.
 - [Won't You Be My Neighbor](https://github.com/automateyournetwork/WontYouBeMyNeighbour) - Multi-agent platform in which agents self-configure and peer with one another over real OSPF and BGP implementations, using the routing control plane itself as the agent interconnect.
 
 ## Libraries & SDKs
 
 *Programming libraries for building AI-driven network automation.*
 
+- [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python) - Official Python library for the Claude API, covering messages, tool use, structured outputs, streaming, and token counting.
 - [anydoc](https://github.com/firecrawl/anydoc) - Rust library and CLI that converts Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF files into GitHub-Flavored Markdown for LLM and agent consumption, with Node.js, Python, and WebAssembly bindings and an installable Agent Skill.
+- [Chroma](https://github.com/chroma-core/chroma) - Open-source embedding database that runs in-process or as a server, storing documents and vectors with metadata filters for RAG retrieval.
+- [FastA2A](https://github.com/datalayer/fasta2a) - Framework-agnostic Python implementation of the A2A protocol that exposes an agent, such as a PydanticAI agent, as an A2A server.
 - [GCF (Graph Compact Format)](https://github.com/blackwell-systems/gcf) - AI-native, lossless wire format for passing structured data to LLMs and agents, with a grammar reverse-engineered from tokenization and attention-level analysis and zero-dependency SDKs in six languages.
+- [genai-prices](https://github.com/pydantic/genai-prices) - Maintained price data and library for calculating the cost of LLM API calls from token usage, including historic and time-of-day pricing.
+- [Gradio](https://github.com/gradio-app/gradio) - Python library for building web UIs for ML and LLM apps, including chat interfaces, in a few lines of code.
+- [LangChain](https://github.com/langchain-ai/langchain) - Framework providing chat model integrations, messages, tools, and a prebuilt agent loop across LLM providers.
+- [LangGraph](https://github.com/langchain-ai/langgraph) - Low-level runtime for building agents as graphs of nodes with explicit typed state, checkpoints, and human-in-the-loop interrupts.
+- [LlamaIndex](https://github.com/run-llama/llama_index) - Framework for RAG and agents over your own data, with document readers, indexes, vector, BM25, and fusion retrievers, and query and chat engines.
+- [Monty](https://github.com/pydantic/monty) - Secure Python sandbox written in Rust for running code written by an LLM without a container, used by PydanticAI's code mode.
+- [Neo4j GraphRAG for Python](https://github.com/neo4j/neo4j-graphrag-python) - Neo4j's official package for RAG over a graph database, with vector, hybrid, and Text2Cypher retrievers, LLM wrappers, and a knowledge-graph builder.
+- [Netconan](https://github.com/intentionet/netconan) - Network configuration anonymizer that removes or replaces passwords, IP addresses, AS numbers, and sensitive words, useful before sending configs to a hosted LLM.
 - [neterse](https://github.com/pcDamasceno/neterse) - Python library and CLI that rewrites verbose network CLI output into minimum-token renderings for LLM agents, dispatching on netmiko, scrapli, raw text or parsed rows. Pitting GCF, TOON, and its own encoders against each other to pick the smallest faithful candidate, with an MCP proxy that compacts upstream tool results.
+- [OpenAI Python SDK](https://github.com/openai/openai-python) - Official Python library for the OpenAI API, covering the Responses and Chat Completions APIs, tool calling, and structured outputs, and usable against OpenAI-compatible endpoints.
+- [OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry instrumentations for LLM providers, vector databases, and frameworks such as LlamaIndex and LangChain.
+- [Pydantic AI Harness](https://pydantic.dev/docs/ai/harness/) - Capability library for PydanticAI agents adding code mode, prompt-injection defence, planning, memory, sub-agents, and context management.
+- [Pydantic Evals](https://ai.pydantic.dev/evals/) - Evaluation framework for LLM systems built from datasets, cases, and evaluators, including LLM-as-a-judge, with reports in the terminal or Logfire.
+- [Pydantic Graph](https://ai.pydantic.dev/graph/) - Typed graph and state machine library from the PydanticAI project for building multi-step agent workflows as nodes and edges in plain Python.
+- [PydanticAI](https://github.com/pydantic/pydantic-ai) - Python agent framework from the Pydantic team with typed tools and dependencies, structured outputs, MCP toolsets, and support for most model providers.
+- [tiktoken](https://github.com/openai/tiktoken) - Fast BPE tokeniser for OpenAI models, used to count tokens and estimate cost before sending a prompt.
 
 ## Platforms & Products
 
 *Commercial and hosted platforms with AI network automation capabilities.*
 
 - [Jev](https://typesafe.ai) - Hosted decision model from TypeSafe AI that returns typed classify, score, and yes/no judgments with calibrated probabilities instead of free text, suited to incident triage, runbook selection, and gating agent actions (proprietary).
+- [Logfire](https://github.com/pydantic/logfire) - Observability platform from Pydantic built on OpenTelemetry that traces LLM calls, agent runs, tool calls, and token costs, with an open-source Python SDK and a hosted backend (proprietary).
 - [NetPilot](https://netpilot.io) - Agent that builds lab topologies from plain-English descriptions, generating vendor-specific configs for Cisco, Juniper, Arista, Nokia, Palo Alto, and Fortinet and deploying them to cloud-hosted devices.
 - [TopoAI](https://www.topoai.cc/) - Generates editable network topology diagram drafts from natural-language descriptions, sketches, and screenshots.
 
@@ -76,14 +104,17 @@ Maintained by [Packet Coders](https://www.packetcoders.io).
 - [clab-mcp-server](https://github.com/seanerama/clab-mcp-server) - MCP server for ContainerLab that deploys and manages containerised network labs through the ContainerLab API.
 - [cml-mcp](https://github.com/xorrkaz/cml-mcp) - MCP server for Cisco Modeling Labs covering lab lifecycle, topology, and node management.
 - [F5 BIG-IP MCP](https://github.com/czirakim/F5.MCP.server) - MCP server for F5 BIG-IP that exposes iControl REST operations across virtual servers, pools, and profiles.
+- [FastMCP](https://github.com/PrefectHQ/fastmcp) - Pythonic framework for building MCP servers and clients, with decorators for tools, resources, and prompts over STDIO and HTTP transports.
 - [gridctl](https://github.com/gridctl/gridctl) - Gateway that aggregates multiple MCP servers and Agent Skills behind a single declarative YAML endpoint, with token-saving output conversion and per-call cost tracking.
 - [Infrahub MCP](https://github.com/opsmill/infrahub-mcp) - MCP server from OpsMill for Infrahub, giving agents access to its schema-driven, version-controlled source of truth.
 - [ISE MCP](https://github.com/automateyournetwork/ISE_MCP) - MCP server that exposes Cisco ISE REST endpoints as FastMCP tools generated from a JSON endpoint map, with per-tool result filtering and streamable HTTP transport.
 - [Itential MCP Server](https://github.com/itential/itential-mcp) - MCP server for the Itential Platform covering workflow orchestration, configuration management, compliance, and platform health.
 - [Junos MCP Server](https://github.com/Juniper/junos-mcp-server) - Official Juniper MCP server bridging MCP clients and Junos devices over PyEZ and NETCONF, with configuration management tools.
 - [MCP Gateway](https://github.com/jongaudu/mcp-gateway) - Proxy server that consolidates multiple MCP backend servers behind a single endpoint, with lazy schema loading and a web dashboard.
+- [MCP Inspector](https://github.com/modelcontextprotocol/inspector) - Official developer tool for connecting to an MCP server, listing and calling its tools, and viewing the protocol messages, with web, CLI, and terminal interfaces.
 - [mcpo](https://github.com/open-webui/mcpo) - Proxy server that exposes any MCP tool as an OpenAPI-compatible HTTP endpoint, making MCP tooling usable from standard web APIs and agents.
 - [Meraki Magic MCP](https://github.com/CiscoDevNet/meraki-magic-mcp-community) - Community MCP server from CiscoDevNet covering the Meraki Dashboard API across wireless, switching, security, and diagnostics.
+- [Model Context Protocol](https://modelcontextprotocol.io/) - Specification and documentation for MCP, the open protocol for connecting LLM applications to tools, resources, and prompts, now under the Linux Foundation's Agentic AI Foundation.
 - [Nautobot MCP](https://github.com/kvncampos/nautobot_mcp) - MCP server for Nautobot with STDIO and HTTP deployments, including embedding search and RAG over network source-of-truth data.
 - [NetBox MCP](https://github.com/automateyournetwork/NetBox_MCP) - Full-CRUD MCP server for NetBox covering 119 object types across all ten API apps through eight generic tools, including next-available IP, prefix, VLAN, and ASN allocation.
 - [netbox-mcp-server](https://github.com/netboxlabs/netbox-mcp-server) - Official NetBox Labs MCP server providing read-only access to NetBox DCIM and IPAM data.
