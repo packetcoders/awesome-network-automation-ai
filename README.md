@@ -154,6 +154,7 @@ Maintained by [Packet Coders](https://www.packetcoders.io).
 
 *Structured courses and training programs.*
 
+- [Agentic AI for Network Automation Bootcamp](https://www.packetcoders.io/agentic-ai-for-network-automation-bootcamp/) - Live five-day cohort from Packet Coders on a hands-on lab network, covering LLM APIs, MCP, RAG, and PydanticAI and LangGraph agents, through to a multi-agent change pipeline with approval gates and independent verification (paid).
 - [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) - Open-source curriculum teaching AI engineering from mathematical foundations through production deployment, with 503 lessons across 20 phases.
 
 ## Books
