@@ -123,6 +123,7 @@ Maintained by [Packet Coders](https://www.packetcoders.io).
 - [pyATS MCP](https://github.com/automateyournetwork/pyATS_MCP) - MCP server wrapping Cisco pyATS and Genie so agents can run show commands, parse output into structured data, and apply configuration over STDIO JSON-RPC.
 - [tailscale-mcp](https://github.com/YawLabs/tailscale-mcp) - MCP server for managing Tailscale tailnets from AI assistants, covering devices, ACLs, DNS, auth keys, users, webhooks, and audit logs.
 - [ThousandEyes MCP Server](https://github.com/CiscoDevNet/ThousandEyes-MCP-Server-official) - Official MCP server for ThousandEyes, letting an assistant query tests, alerts, outages, and BGP routing data.
+- [ZeroLog Infrastructure Reference MCP](https://infrastructure-reference.zerolog.ch/) - Hosted read-only Streamable HTTP MCP server for SNMP OID/MIB lookup, network hardware error codes, and batch queries without an account or API key.
 
 ## Articles & Blog Posts
 
