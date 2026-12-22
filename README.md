@@ -28,7 +28,6 @@ Maintained by [Packet Coders](https://www.packetcoders.io).
 
 *Open-source tools and frameworks that combine AI/ML with network automation.*
 
-- [NetOps Toolkit](https://github.com/GTalksTech/netops-toolkit) - Scripts, prompt packs, and lab files for AI-assisted network engineering, including Netmiko documentation pipelines, a FastMCP network assistant, and local model setup guides.
 - [Packet Buddy](https://github.com/automateyournetwork/packet_buddy) - Dockerised Streamlit app that embeds a packet capture and answers questions about it conversationally, running fully locally against Ollama models.
 - [Packet RAPTOR](https://github.com/automateyournetwork/packet_raptor) - Packet capture assistant that builds a RAPTOR recursive-summary tree over the capture before querying it, aimed at larger files than a flat retrieval approach handles well.
 
@@ -100,6 +99,7 @@ Maintained by [Packet Coders](https://www.packetcoders.io).
 
 - [niwashi-mcp](https://github.com/k3l0-dev/niwashi-mcp) - Schema-driven MCP server for Cisco ACI that lets an agent search the APIC object model, inspect a class schema, and run filtered queries without hardcoded class knowledge. Install with `uvx niwashi-mcp`. Read-only, source-available under a non-commercial licence.
 - [ACI MCP Server](https://github.com/automateyournetwork/ACI_MCP) - MCP server for the Cisco ACI APIC that builds read and write tools from a configurable endpoint map, handling token-based authentication and APIC payload wrapping.
+- [Auvik MCP Server](https://github.com/GTalksTech/auvik-mcp) - MCP server for Auvik network monitoring with 15 tools for alerts, inventory, hardware health, and statistics, where the only write is a guarded alert dismissal.
 - [Catalyst Center MCP](https://github.com/richbibby/catalyst-center-mcp) - MCP server for Cisco Catalyst Center (formerly DNA Center) exposing device inventory, client, and site data for management and monitoring.
 - [Cisco SD-WAN MCP](https://github.com/siddhartha2303/cisco-sdwan-mcp) - Read-only MCP server that queries Cisco vManage for SD-WAN fabric devices, policies, and operational state.
 - [Cisco Secure Firewall FMC MCP](https://github.com/CiscoDevNet/CiscoFMC-MCP-server-community) - MCP server for Firepower Management Center that searches access policies by IP, FQDN, or identity indicator such as SGT and realm user, and resolves FTD devices to their assigned policies.
@@ -123,6 +123,7 @@ Maintained by [Packet Coders](https://www.packetcoders.io).
 - [Netdryrun](https://github.com/netdryrun/Netdryrun) - MCP server that dry-runs a BGP or routing change in a real containerlab lab and returns a pass, fail or inconclusive verdict with evidence, so an agent can test a change before applying it. Also a CLI and GitHub Action.
 - [Netmiko MCP](https://github.com/ktbyers/netmiko_mcp) - MCP server that gives AI agents controlled SSH access to network devices via Netmiko, with command whitelisting for safety.
 - [pyATS MCP](https://github.com/automateyournetwork/pyATS_MCP) - MCP server wrapping Cisco pyATS and Genie so agents can run show commands, parse output into structured data, and apply configuration over STDIO JSON-RPC.
+- [SonicWall NSM MCP Server](https://github.com/GTalksTech/sonicwall-mcp) - Read-only MCP server for SonicWall Network Security Manager SaaS with 46 tools for fleet posture, live firewall reads, and config changes.
 - [tailscale-mcp](https://github.com/YawLabs/tailscale-mcp) - MCP server for managing Tailscale tailnets from AI assistants, covering devices, ACLs, DNS, auth keys, users, webhooks, and audit logs.
 - [ThousandEyes MCP Server](https://github.com/CiscoDevNet/ThousandEyes-MCP-Server-official) - Official MCP server for ThousandEyes, letting an assistant query tests, alerts, outages, and BGP routing data.
 
@@ -138,7 +139,9 @@ Maintained by [Packet Coders](https://www.packetcoders.io).
 
 *Hands-on tutorials and how-to guides.*
 
+- [AI for Network Engineers](https://gtalkstech.com/start/) - Getting-started guide with step-by-step AI labs on a small Cisco network and resource picks by topic.
 - [NetAgents](https://netagents.ai/) - Field guide to agentic AI in networking, cataloguing what vendors and open-source projects are shipping, alongside explainers on MCP and the IETF drafts bringing it to network devices, agent security risks, and TM Forum autonomy levels.
+- [NetOps Toolkit](https://github.com/GTalksTech/netops-toolkit) - Scripts, prompt packs, and lab files for AI-assisted network engineering, including Netmiko documentation pipelines, a FastMCP network assistant, and local model setup guides.
 
 ## Videos & Talks
 
