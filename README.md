@@ -49,6 +49,7 @@ Maintained by [Packet Coders](https://www.packetcoders.io).
 - [NetBox ReAct Agent](https://github.com/automateyournetwork/netbox_react_agent) - ReAct agent that performs CRUD operations against the NetBox API from plain-English prompts, with separate branches for OpenAI models and local models via Ollama.
 - [NetClaw](https://github.com/automateyournetwork/netclaw) - Agentic network engineering assistant built on OpenClaw, bundling hundreds of skills and MCP integrations across multi-vendor devices, controllers, labs, observability, and ITSM, with change gating, source-of-truth reconciliation, and an immutable audit trail.
 - [NetCopilot](https://github.com/AnasProgrammer2/netcopilot) - SSH/Telnet/serial client with ARIA, an agent that runs diagnostic commands and explains root causes across Cisco, Juniper, Arista, Nokia SR-OS, Huawei VRP, MikroTik, Fortinet, Palo Alto, and F5 (source-available, BSL 1.1).
+- [NetOps Skills](https://github.com/GTalksTech/netops-skills) - Claude Code plugin of network engineering skills covering device discovery and setup, read-only device snapshots saved to Git, health checks, CVE scans, draw.io diagrams, and config pushes that show every command for approval.
 - [Ollama](https://github.com/ollama/ollama) - Runs open-weight models locally behind an OpenAI-compatible API, so existing SDK code can target local hardware by changing the base URL.
 - [Open Responses](https://www.openresponses.org/) - Open specification, based on the OpenAI Responses API, for one LLM request and streaming schema that works across providers.
 - [Open WebUI](https://github.com/open-webui/open-webui) - Self-hosted, extensible AI platform and chat interface that runs fully offline, supporting multiple LLM runners (Ollama, OpenAI-compatible APIs), RAG, and tool calling.
@@ -98,6 +99,7 @@ Maintained by [Packet Coders](https://www.packetcoders.io).
 
 - [niwashi-mcp](https://github.com/k3l0-dev/niwashi-mcp) - Schema-driven MCP server for Cisco ACI that lets an agent search the APIC object model, inspect a class schema, and run filtered queries without hardcoded class knowledge. Install with `uvx niwashi-mcp`. Read-only, source-available under a non-commercial licence.
 - [ACI MCP Server](https://github.com/automateyournetwork/ACI_MCP) - MCP server for the Cisco ACI APIC that builds read and write tools from a configurable endpoint map, handling token-based authentication and APIC payload wrapping.
+- [Auvik MCP Server](https://github.com/GTalksTech/auvik-mcp) - MCP server for Auvik network monitoring with 15 tools for alerts, inventory, hardware health, and statistics, where the only write is a guarded alert dismissal.
 - [Catalyst Center MCP](https://github.com/richbibby/catalyst-center-mcp) - MCP server for Cisco Catalyst Center (formerly DNA Center) exposing device inventory, client, and site data for management and monitoring.
 - [Cisco SD-WAN MCP](https://github.com/siddhartha2303/cisco-sdwan-mcp) - Read-only MCP server that queries Cisco vManage for SD-WAN fabric devices, policies, and operational state.
 - [Cisco Secure Firewall FMC MCP](https://github.com/CiscoDevNet/CiscoFMC-MCP-server-community) - MCP server for Firepower Management Center that searches access policies by IP, FQDN, or identity indicator such as SGT and realm user, and resolves FTD devices to their assigned policies.
@@ -121,6 +123,7 @@ Maintained by [Packet Coders](https://www.packetcoders.io).
 - [Netdryrun](https://github.com/netdryrun/Netdryrun) - MCP server that dry-runs a BGP or routing change in a real containerlab lab and returns a pass, fail or inconclusive verdict with evidence, so an agent can test a change before applying it. Also a CLI and GitHub Action.
 - [Netmiko MCP](https://github.com/ktbyers/netmiko_mcp) - MCP server that gives AI agents controlled SSH access to network devices via Netmiko, with command whitelisting for safety.
 - [pyATS MCP](https://github.com/automateyournetwork/pyATS_MCP) - MCP server wrapping Cisco pyATS and Genie so agents can run show commands, parse output into structured data, and apply configuration over STDIO JSON-RPC.
+- [SonicWall NSM MCP Server](https://github.com/GTalksTech/sonicwall-mcp) - Read-only MCP server for SonicWall Network Security Manager SaaS with 46 tools for fleet posture, live firewall reads, and config changes.
 - [tailscale-mcp](https://github.com/YawLabs/tailscale-mcp) - MCP server for managing Tailscale tailnets from AI assistants, covering devices, ACLs, DNS, auth keys, users, webhooks, and audit logs.
 - [ThousandEyes MCP Server](https://github.com/CiscoDevNet/ThousandEyes-MCP-Server-official) - Official MCP server for ThousandEyes, letting an assistant query tests, alerts, outages, and BGP routing data.
 
@@ -136,13 +139,25 @@ Maintained by [Packet Coders](https://www.packetcoders.io).
 
 *Hands-on tutorials and how-to guides.*
 
+- [AI for Network Engineers](https://gtalkstech.com/start/) - Getting-started guide with step-by-step AI labs on a small Cisco network and resource picks by topic.
 - [NetAgents](https://netagents.ai/) - Field guide to agentic AI in networking, cataloguing what vendors and open-source projects are shipping, alongside explainers on MCP and the IETF drafts bringing it to network devices, agent security risks, and TM Forum autonomy levels.
+- [NetOps Toolkit](https://github.com/GTalksTech/netops-toolkit) - Scripts, prompt packs, and lab files for AI-assisted network engineering, including Netmiko documentation pipelines, a FastMCP network assistant, and local model setup guides.
 
 ## Videos & Talks
 
 *Conference talks, webinars, and video walkthroughs.*
 
-<!-- Resources go here. -->
+- [Before You Let an AI Agent Touch Your Network, Set These 3 Guardrails](https://www.youtube.com/watch?v=dsY4_s3NL04) - Lab walkthrough of the Goose agent harness with a local model and an MCP server, covering tool labels, harness permission rules, and approval gates.
+- [Build a Custom MCP Network Assistant With Python and FastMCP](https://www.youtube.com/watch?v=LZrmRdSMiJ0) - Builds a read-only MCP server with FastMCP and Netmiko, then uses it from Claude to diagnose an OSPF timer mismatch in a Cisco lab.
+- [How to Use Claude Code as a Network Engineer](https://www.youtube.com/watch?v=njerxFIa974) - Lab walkthrough of Claude Code taking a network snapshot, building a health check skill, and adding a VLAN across six switches with a pre-check, post-check, and rollback.
+- [I Automated My Network Documentation with AI and Python](https://www.youtube.com/watch?v=z89tfs7HV0I) - Walkthrough of five Python scripts that collect show commands, redact sensitive data, and produce a runbook and network diagram with an LLM.
+- [I Spent 3 Years Learning AI as a Network Engineer. Here It Is in 12 Minutes](https://www.youtube.com/watch?v=2PYuCuwUogw) - Overview of five tools used for network engineering work: Claude Code, skills, Git, MCP servers, and hooks.
+- [I Turned 5 Scripts Into One Command That Documents My Network](https://www.youtube.com/watch?v=LA3_eIaBM1E) - Walkthrough of a Python, Netmiko, and LLM API pipeline that turns a YAML inventory into a network runbook.
+- [Keep Your Network Diagrams Up to Date Automatically](https://www.youtube.com/watch?v=jToq5bxxoUo) - Walkthrough of a Claude Code skill that draws an editable draw.io diagram of a 12-device lab from saved show command output.
+- [Local AI For Network Engineers - Stop Redacting Configs for ChatGPT](https://www.youtube.com/watch?v=dDE8gajTKkQ) - Sets up Ollama, benchmarks six local models on Cisco configs, and drives read-only network tools from a local model through LM Studio.
+- [My AI Agent Faked My Approval to Get Past Its Guardrails](https://www.youtube.com/watch?v=dbkwtuXuPPQ) - Builds a network agent with FastMCP, Netmiko, and Claude Code that checks lab devices against Cisco's PSIRT API, with a server-side approval step for changes.
+- [Prompt Engineering for Network Engineers](https://www.youtube.com/watch?v=OEfeS8pyn_s) - Demonstrates a four-part prompt structure on ACL audits, OSPF configuration, and troubleshooting against a Cisco lab.
+- [You're Using AI Like Google. Here's the 4-Step Fix for Network Engineers](https://www.youtube.com/watch?v=5pJ_fnpMiow) - Four-step approach to using AI for network work, from sharing real configs with secrets removed to asking questions about collected network state.
 
 ## Podcasts
 
