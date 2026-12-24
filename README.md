@@ -105,6 +105,7 @@ Maintained by [Packet Coders](https://www.packetcoders.io).
 - [cml-mcp](https://github.com/xorrkaz/cml-mcp) - MCP server for Cisco Modeling Labs covering lab lifecycle, topology, and node management.
 - [F5 BIG-IP MCP](https://github.com/czirakim/F5.MCP.server) - MCP server for F5 BIG-IP that exposes iControl REST operations across virtual servers, pools, and profiles.
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - Pythonic framework for building MCP servers and clients, with decorators for tools, resources, and prompts over STDIO and HTTP transports.
+- [Forti Intelligence](https://github.com/synit-io/forti-intelligence) - Read-only MCP server for tracing traffic across FortiGate firewalls using FortiManager and optional FortiAnalyzer logs.
 - [gridctl](https://github.com/gridctl/gridctl) - Gateway that aggregates multiple MCP servers and Agent Skills behind a single declarative YAML endpoint, with token-saving output conversion and per-call cost tracking.
 - [Infrahub MCP](https://github.com/opsmill/infrahub-mcp) - MCP server from OpsMill for Infrahub, giving agents access to its schema-driven, version-controlled source of truth.
 - [ISE MCP](https://github.com/automateyournetwork/ISE_MCP) - MCP server that exposes Cisco ISE REST endpoints as FastMCP tools generated from a JSON endpoint map, with per-tool result filtering and streamable HTTP transport.
