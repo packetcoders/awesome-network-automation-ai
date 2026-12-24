@@ -90,6 +90,7 @@ Maintained by [Packet Coders](https://www.packetcoders.io).
 - [Jev](https://typesafe.ai) - Hosted decision model from TypeSafe AI that returns typed classify, score, and yes/no judgments with calibrated probabilities instead of free text, suited to incident triage, runbook selection, and gating agent actions (proprietary).
 - [Logfire](https://github.com/pydantic/logfire) - Observability platform from Pydantic built on OpenTelemetry that traces LLM calls, agent runs, tool calls, and token costs, with an open-source Python SDK and a hosted backend (proprietary).
 - [NetPilot](https://netpilot.io) - Agent that builds lab topologies from plain-English descriptions, generating vendor-specific configs for Cisco, Juniper, Arista, Nokia, Palo Alto, and Fortinet and deploying them to cloud-hosted devices.
+- [probectl](https://github.com/ctlplne/probectl) - Explains network incidents using cited routing, flow and device measurements, with an optional language model.
 - [TopoAI](https://www.topoai.cc/) - Generates editable network topology diagram drafts from natural-language descriptions, sketches, and screenshots.
 
 ## Model Context Protocol (MCP)
