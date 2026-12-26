@@ -121,6 +121,7 @@ Maintained by [Packet Coders](https://www.packetcoders.io).
 - [Netdryrun](https://github.com/netdryrun/Netdryrun) - MCP server that dry-runs a BGP or routing change in a real containerlab lab and returns a pass, fail or inconclusive verdict with evidence, so an agent can test a change before applying it. Also a CLI and GitHub Action.
 - [Netmiko MCP](https://github.com/ktbyers/netmiko_mcp) - MCP server that gives AI agents controlled SSH access to network devices via Netmiko, with command whitelisting for safety.
 - [pyATS MCP](https://github.com/automateyournetwork/pyATS_MCP) - MCP server wrapping Cisco pyATS and Genie so agents can run show commands, parse output into structured data, and apply configuration over STDIO JSON-RPC.
+- [remmap-bgp-audit](https://github.com/remmapai/remmap-bgp-audit) - Offline BGP and RPKI/ROA security auditor for FRR, BIRD, Cisco IOS/NX-OS, Arista EOS, and Juniper Junos configurations, with a read-only stdio MCP server, SARIF output, and a GitHub Action.
 - [tailscale-mcp](https://github.com/YawLabs/tailscale-mcp) - MCP server for managing Tailscale tailnets from AI assistants, covering devices, ACLs, DNS, auth keys, users, webhooks, and audit logs.
 - [ThousandEyes MCP Server](https://github.com/CiscoDevNet/ThousandEyes-MCP-Server-official) - Official MCP server for ThousandEyes, letting an assistant query tests, alerts, outages, and BGP routing data.
 
