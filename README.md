@@ -137,6 +137,7 @@ Maintained by [Packet Coders](https://www.packetcoders.io).
 *Hands-on tutorials and how-to guides.*
 
 - [NetAgents](https://netagents.ai/) - Field guide to agentic AI in networking, cataloguing what vendors and open-source projects are shipping, alongside explainers on MCP and the IETF drafts bringing it to network devices, agent security risks, and TM Forum autonomy levels.
+- [NetAI Directory](https://netai-directory.pages.dev/?from=awesome-network-automation-ai) - Free directory of AI use cases, agents and MCP servers for network engineers, each linked to its public source.
 
 ## Videos & Talks
 
